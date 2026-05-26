@@ -1,0 +1,34 @@
+# Credentials - never commit
+.env
+.env.*
+!.env.example
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data files (too large or derived)
+data/raw/
+data/cleaned/
+data/json/
+source_doc/
+test_stuff/
+
+# PDFs (exclude test/scratch PDFs; keep docs/)
+*.pdf
+!docs/*.pdf
+
+# macOS
+.DS_Store
+
+# Poetry
+# poetry.lock is intentionally kept for reproducibility
